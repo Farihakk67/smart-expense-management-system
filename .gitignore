@@ -1,0 +1,19 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# E2E generated artifacts
+e2e-tests/test-results/
+e2e-tests/playwright-report/
+e2e-tests/allure-results/
+e2e-tests/allure-report/
+e2e-tests/debug.log
+
+# Environment files
+.env
+backend/.env

@@ -1,0 +1,16 @@
+{
+  "name": "smart-expense-management-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for Smart Expense Management System",
+  "scripts": {
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down",
+    "test:e2e": "cd e2e-tests && npm install && npm run test:e2e",
+    "allure:generate": "cd e2e-tests && npm run allure:generate",
+    "allure:open": "cd e2e-tests && npm run allure:open"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0"
+  }
+}

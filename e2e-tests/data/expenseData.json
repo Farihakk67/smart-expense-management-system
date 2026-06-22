@@ -1,0 +1,126 @@
+{
+  "user": {
+    "name": "John Doe",
+    "email": "john@test.com",
+    "password": "123456",
+    "invalidEmail": "invalid@test.com",
+    "invalidPassword": "wrongpassword",
+    "updatedName": "Johnathan Doe"
+  },
+    "validExpenses": [
+    {
+      "title": "Groceries",
+      "amount": "5000",
+      "category": "Food",
+      "date": "2026-06-10",
+      "notes": "Weekly grocery shopping"
+    },
+    {
+      "title": "Restaurant Lunch",
+      "amount": "1200",
+      "category": "Food",
+      "date": "2026-06-11",
+      "notes": "Lunch with team"
+    },
+    {
+      "title": "Uber",
+      "amount": "800",
+      "category": "Transport",
+      "date": "2026-06-11",
+      "notes": "Ride to office"
+    },
+    {
+      "title": "Gas",
+      "amount": "3500",
+      "category": "Transport",
+      "date": "2026-06-12",
+      "notes": "Car fuel"
+    },
+    {
+      "title": "Electricity",
+      "amount": "12000",
+      "category": "Bills",
+      "date": "2026-06-12",
+      "notes": "Monthly electricity bill"
+    },
+    {
+      "title": "Internet Bill",
+      "amount": "2500",
+      "category": "Bills",
+      "date": "2026-06-13",
+      "notes": "Monthly broadband"
+    },
+    {
+      "title": "Movie Tickets",
+      "amount": "1600",
+      "category": "Entertainment",
+      "date": "2026-06-14",
+      "notes": "Cinema - 2 tickets"
+    },
+    {
+      "title": "Gaming Pass",
+      "amount": "999",
+      "category": "Entertainment",
+      "date": "2026-06-15",
+      "notes": "Monthly subscription"
+    },
+    {
+      "title": "Doctor Visit",
+      "amount": "3000",
+      "category": "Healthcare",
+      "date": "2026-06-16",
+      "notes": "General checkup"
+    },
+    {
+      "title": "Medicine",
+      "amount": "850",
+      "category": "Healthcare",
+      "date": "2026-06-17",
+      "notes": "Pharmacy purchase"
+    },
+    {
+      "title": "Books",
+      "amount": "1500",
+      "category": "Others",
+      "date": "2026-06-18",
+      "notes": "Educational books"
+    },
+    {
+      "title": "Hair Salon",
+      "amount": "1200",
+      "category": "Others",
+      "date": "2026-06-19",
+      "notes": "Haircut and styling"
+    }
+  ],
+  "invalidExpenses": [
+    {
+      "title": "",
+      "amount": "1000",
+      "category": "Food",
+      "date": "2026-06-18",
+      "notes": "Missing title test"
+    },
+    {
+      "title": "Invalid Amount",
+      "amount": "-500",
+      "category": "Transport",
+      "date": "2026-06-18",
+      "notes": "Negative amount test"
+    },
+    {
+      "title": "Zero Amount",
+      "amount": "0",
+      "category": "Bills",
+      "date": "2026-06-18",
+      "notes": "Zero amount test"
+    },
+    {
+      "title": "Missing Date",
+      "amount": "2500",
+      "category": "Food",
+      "date": "",
+      "notes": "Missing date test"
+    }
+  ]
+}
