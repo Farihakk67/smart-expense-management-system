@@ -13,8 +13,9 @@ module.exports = defineConfig({
   use: {
     baseURL: 'http://localhost:3000',
     trace: 'on',
-    screenshot: 'only-on-failure',
+    screenshot: 'on',
     video: 'on',
+    headless: false,
   },
   projects: [
     {
